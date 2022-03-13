@@ -1,4 +1,4 @@
-# Welcome to the WindowsRelatedBatch wiki page!
+# Welcome to the UsefulWindowsProgram official wiki page!
 
 I'm Edward, one of the contributor that contribute here often after class, I'm a high school student that wanted to make your Windows experience more smoother, better and way more stable than before.
 
